@@ -1,0 +1,69 @@
+# SPECIAL ASSISTANT, POLITICAL AFFAIRS, P3
+
+- 組織: Department of Peace Operations
+- タイトル: SPECIAL ASSISTANT, POLITICAL AFFAIRS, P3
+- 勤務地: New York
+- グレード: P-3
+- 締切: 2026-12-23
+- 元のURL: https://careers.un.org/jobSearchDescription/288697?language=en
+- 取得日時: 2026-12-19 03:34 JST
+
+---
+
+Org. Setting and Reporting
+Established in 1997, UNMAS works to eliminate the threat posed by mines, explosive remnants of war and improvised explosive devices by coordinating United Nations mine action, leading operational responses at the country level, and supporting the development of standards, policies and norms. As a specialized service of the United Nations located within the Department of Peace Operations, UNMAS operates under UN legislative mandates of both the General Assembly and the Security Council. UNMAS also responds to specific requests for support from the UN Secretary-General or designated official. This position is located in the Director's office of the Mine Action Service, Office of Mine action and Police, within the Department of Peace Operations in New York. The incumbent will report to the Director, Mine Action Service.
+
+Responsibilities
+Within delegated authority, the incumbent will be responsible for the following duties: Monitors developments and emerging issues requiring the Director's attention and action. - Supports the Director of the United Nations Mine Action Service in his/her functions, including by the provision of sound policy advice on emerging issues requiring his/her attention. - Provides assistance to the Director in the strategic management of the Division, liaising closely with its sections and field programmes as well as key partners and stakeholders. - Supports the Director in his/ her interactions with other UN entities by working closely with liaison staff of senior officials of those entities - Identifies, researches, analyses, prepares and/or organizes information and briefing materials for the Director to facilitate decision-making and leadership in management strategic planning/review processes. - Coordinates the substantive and organizational preparations for the Director's participation in meetings and missions/key events. - Drafts speeches and/or design presentation materials (including multi-media) for delivery by the Director in events, meetings and other external fora ensuring that UNMAS positions, goals, objectives, strategies and/or policies on UNMAS programmes are appropriately reflected in these materials. - Serves as a liaison with other departments and agencies in New York and in the field, as well as the diplomatic community. - Assists the Director in developing policies [CG3.1]related to UNMAS' capacity-building, service delivery, programme planning and operations and ensures information about decisions taken is disseminated to staff and acted upon in a timely and appropriate manner - Manages the Front Office of the Director including through prioritization of action, scheduling of engagements, implementation of actions and tasking of UNMAS sections, oversees the effective maintenance of his/her calendar, reviewing outgoing correspondence, , preparing meeting notes, overseeing arrangements for duty travel and completing miscellaneous administrative tasks. - Coordinates inputs to UN reports as required. Takes notes on internal meetings chaired by the Director and ensues follow-up. - Oversees the timely preparation and the quality and accuracy of contents of all documents engaging the Director's responsibility. - During the Director's absence, provides substantive and business continuity to the Officer in Charge. - Performs other assignment as required
+
+Competencies
+Professionalism: Ability to provide specialized advice on a broad range of policy issues; Shows the ability to coordinate a multi-stakeholder process with respect to divergent approaches and norms; Shows pride in work and in achievements; demonstrates professional competence and mastery of subject matter; is conscientious and efficient in meeting commitments, observing deadlines and achieving results; is motivated by professional rather than personal concerns; shows persistence when faced with difficult problems or challenges; remains calm in stressful situations; takes responsibility for incorporating gender perspectives and ensuring the equal participation of women and men in all areas of work. Communication: Speaks and writes clearly and effectively; listens to others, correctly interprets messages from others and responds appropriately; asks questions to clarify, and exhibits interest in having two-way communication; tailors language, tone, style and format to match the audience; demonstrates openness in sharing information and keeping people informed. Planning & Organizing: Develops clear goals that are consistent with agreed strategies; identifies priority activities and assignments; adjusts priorities as required; allocates appropriate amount of time and resources for completing work; foresees risks and allows for contingencies when planning; monitors and adjusts plans and actions as necessary; and uses time efficiently.
+
+Education
+Advanced university degree (i.e. Master's degree or equivalent) in political or social science, international studies, law or other relevant field is required. A first-level university degree in combination with two additional years of qualifying experience may be accepted in lieu of the advanced university degree.
+
+Job - Specific Qualification
+Not available.
+
+Work Experience
+A minimum of five years of progressively responsible international experience in political affairs or related area is required Experience in peacekeeping or humanitarian affairs is required Experience in supporting senior managers is desirable.
+
+Languages
+English and French are the working languages of the United Nations Secretariat. For this job opening, English is required. French is desirable. The table below shows the minimum required level for each skill in these languages, according to the UN Language Framework (please consult
+https://languages.un.org
+for details).
+
+Required Languages
+Language
+Reading
+Writing
+Listening
+Speaking
+English
+UN Level II
+UN Level II
+UN Level II
+UN Level II
+Desirable Languages
+Language
+Reading
+Writing
+Listening
+Speaking
+French
+UN Level II
+UN Level II
+UN Level II
+UN Level II
+
+Assessment
+Evaluation of qualified candidates may include an assessment exercise which may be followed by competency-based interview
+
+Special Notice
+• This position is temporarily available from 1 January 2027 to 31 July 2027. If the selected candidate is a staff member from the United Nations Secretariat, the selection will be administered as a temporary assignment. • While this temporary assignment may provide the successful applicant with an opportunity to gain new work experience, the selection for this position is for a limited period and has no bearing on the future incumbency of the post. • Subject to the funding source of the position, the eligibility for this temporary job opening may be limited to candidates based at the duty station. • This temporary job opening may be limited to “internal candidates,” who have been recruited through a competitive examination administered according to staff rule 4.16 or staff selection process including the review of a central review body established according to staff rule 4.15. • Staff members of the United Nations common system organizations who will reach the mandatory age of separation or retirement within the duration of the current temporary need period are not eligible to apply.Submitting an application or selection for the current temporary job opening does not delay or increase the mandatory age of separation. • Retirees above the mandatory age of separation who wish to be considered for the current temporary job opening must indicate the reason for their last separation as "retirement." Such retirees shall not be employed by the Organization, unless (a) the operational requirements of the Organization cannot be met by staff members who are qualified and available to perform the required functions; and (b) the proposed employment would not adversely affect the career development or redeployment opportunities of other staff members and represents both a cost-effective and operationally sound solution to meet the needs of the service. The United Nations Secretariat is committed to achieving 50/50 gender balance and geographical diversity in its staff. Female candidates are strongly encouraged to apply for this position. At the United Nations, the paramount consideration in the recruitment and employment of staff is the necessity of securing the highest standards of efficiency, competence and integrity, with due regard to geographic diversity. All employment decisions are made on the basis of qualifications and organizational needs. The United Nations is committed to creating a diverse and inclusive environment of mutual respect. The United Nations recruits and employs staff regardless of gender identity, sexual orientation, race, religious, cultural and ethnic backgrounds or disabilities. Pursuant to section 7.11 of ST/AI/2012/2/Rev.1, candidates recruited through the young professionals programme who have not served for a minimum of two years in the position of their initial assignment are not eligible to apply to this position.
+
+United Nations Considerations
+According to article 101, paragraph 3, of the Charter of the United Nations, the paramount consideration in the employment of the staff is the necessity of securing the highest standards of efficiency, competence, and integrity. Candidates will not be considered for employment with the United Nations if they have committed violations of international human rights law, violations of international humanitarian law, sexual exploitation, sexual abuse, or sexual harassment, or if there are reasonable grounds to believe that they have been involved in the commission of any of these acts. The term “sexual exploitation” means any actual or attempted abuse of a position of vulnerability, differential power, or trust, for sexual purposes, including, but not limited to, profiting monetarily, socially or politically from the sexual exploitation of another. The term “sexual abuse” means the actual or threatened physical intrusion of a sexual nature, whether by force or under unequal or coercive conditions. The term “sexual harassment” means any unwelcome conduct of a sexual nature that might reasonably be expected or be perceived to cause offence or humiliation, when such conduct interferes with work, is made a condition of employment or creates an intimidating, hostile or offensive work environment, and when the gravity of the conduct warrants the termination of the perpetrator’s working relationship. Candidates who have committed crimes other than minor traffic offences may not be considered for employment. Due regard will be paid to the importance of recruiting the staff on as wide a geographical basis as possible. The United Nations places no restrictions on the eligibility of men and women to participate in any capacity and under conditions of equality in its principal and subsidiary organs. The United Nations Secretariat is a non-smoking environment. Reasonable accommodation may be provided to applicants with disabilities upon request, to support their participation in the recruitment process. By accepting a letter of appointment, staff members are subject to the authority of the Secretary-General, who may assign them to any of the activities or offices of the United Nations in accordance with staff regulation 1.2 (c). Further, staff members in the Professional and higher category up to and including the D-2 level and the Field Service category are normally required to move periodically to discharge functions in different duty stations under conditions established in ST/AI/2023/3 on Mobility, as may be amended or revised. This condition of service applies to all position specific job openings and does not apply to temporary positions. Applicants are urged to carefully follow all instructions available in the online recruitment platform, inspira, and to refer to the Applicant Guide by clicking on “Manuals” in the “Help” tile of the inspira account-holder homepage. The evaluation of applicants will be conducted on the basis of the information submitted in the application according to the evaluation criteria of the job opening and the applicable internal legislations of the United Nations including the Charter of the United Nations, resolutions of the General Assembly, the Staff Regulations and Rules, administrative issuances and guidelines. Applicants must provide complete and accurate information pertaining to their personal profile and qualifications according to the instructions provided in inspira to be considered for the current job opening. No amendment, addition, deletion, revision or modification shall be made to applications that have been submitted. Candidates under serious consideration for selection will be subject to reference checks to verify the information provided in the application. All external candidates recruited in accordance with section 2.2 (a) of ST/AI/2025/3 for a fixed term appointment without limitation and all external candidates recruited in accordance with section 2.2. (c) of ST/AI/2025/3 for a fixed term appointment limited to the entity are subject to an initial probationary period of one year under a fixed-term appointment. Job openings advertised on the Careers Portal will be removed at 11:59 p.m. (New York time) on the deadline date.
+
+No Fee
+THE UNITED NATIONS DOES NOT CHARGE A FEE AT ANY STAGE OF THE RECRUITMENT PROCESS (APPLICATION, INTERVIEW MEETING, PROCESSING, OR TRAINING). THE UNITED NATIONS DOES NOT CONCERN ITSELF WITH INFORMATION ON APPLICANTS’ BANK ACCOUNTS.
